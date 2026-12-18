@@ -23,3 +23,11 @@ Actual: Surgery shows Unclear or partly covered.
 Result: Fail.
 Why it may happen: the AI says the exact policy start date is not confirmed.
 Improvement idea: add the policy start date as a clear field, so the AI does not have to guess.
+
+## Test result 2 (after the fix)
+Change made: added a box "How long have you had this policy?" so the AI does not have to guess the policy age.
+I chose: 2 years or more, then tapped Check my cover.
+Expected: Surgery shows Likely covered.
+Actual: Surgery shows Likely covered.
+Result: Pass.
+Learning: when the AI lacks a key fact, it plays safe and says Unclear. Asking the user for that fact fixed it.
