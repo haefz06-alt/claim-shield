@@ -37,3 +37,15 @@ I chose: Less than 2 years, then tapped Check my cover.
 Expected: Surgery shows Not covered (waiting period not complete).
 Actual: Surgery shows Not covered.
 Result: Pass.
+
+## Test result 4
+I chose: I'm not sure, then tapped Check my cover.
+Expected: Surgery shows Unclear (policy age not known, so the app must not guess).
+Actual: Surgery shows "Unclear or partly covered".
+Result: Pass.
+
+## Summary of testing
+- 4 tests done on the AI version.
+- 1 problem found (AI said Unclear even when policy age was 3 years) and fixed by adding a policy age box.
+- After the fix, all 3 policy-age choices gave the expected result.
+- Limit: AI answers can vary, so each test should be repeated a few times before trusting it.
