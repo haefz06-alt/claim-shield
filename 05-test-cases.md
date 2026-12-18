@@ -31,3 +31,9 @@ Expected: Surgery shows Likely covered.
 Actual: Surgery shows Likely covered.
 Result: Pass.
 Learning: when the AI lacks a key fact, it plays safe and says Unclear. Asking the user for that fact fixed it.
+
+## Test result 3
+I chose: Less than 2 years, then tapped Check my cover.
+Expected: Surgery shows Not covered (waiting period not complete).
+Actual: Surgery shows Not covered.
+Result: Pass.
