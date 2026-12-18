@@ -15,3 +15,11 @@ Sample case: hernia surgery, 3 days in hospital, estimated bill Rs 1,06,000 (mad
 
 ## What I would improve
 (Write after testing.)
+
+## Test result 1
+I changed the policy age to 3 years and tapped Check my cover.
+Expected: Surgery shows Likely covered (waiting period of 2 years is over).
+Actual: Surgery shows Unclear or partly covered.
+Result: Fail.
+Why it may happen: the AI says the exact policy start date is not confirmed.
+Improvement idea: add the policy start date as a clear field, so the AI does not have to guess.
